@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="54" viewBox="0 0 408 54" fill="none">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d97706" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-3%" y="-5%" width="106%" height="114%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <g filter="url(#cardShadow)">
+    <rect x="4" y="4" width="400" height="46" rx="14" fill="url(#footGrad)" stroke="#dce4ef" stroke-width="1"/>
+  </g>
+  <rect x="64" y="4.5" width="280" height="1.2" fill="url(#footAccent)"/>
+  <circle cx="24" cy="27" r="3.6" fill="#d97706"/>
+  <text x="36" y="31" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" font-size="11.8" font-weight="500" fill="#475569">用咖啡驱动大脑，用 Bug 丰富生活</text>
+  <text x="386" y="31" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="700" fill="#64748b">小兄弟 · GITHUB</text>
+</svg>

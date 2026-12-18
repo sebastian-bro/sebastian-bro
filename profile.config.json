@@ -1,0 +1,71 @@
+{
+  "username": "sebastian-bro",
+  "nickname": "小兄弟",
+  "englishAlias": "Xiaoxiongdi",
+  "titleZh": "全栈天才程序员",
+  "titleEn": "Full-Stack Genius Engineer",
+  "sloganZh": "用咖啡驱动大脑，用 Bug 丰富生活",
+  "sloganEn": "Powered by Coffee, Enriched by Bugs.",
+  "tags": [
+    "Frontend",
+    "Backend",
+    "Architecture",
+    "AI & DevTools"
+  ],
+  "philosophy": [
+    {
+      "num": "01",
+      "title": "End-to-End Craft",
+      "desc": "从像素级交互到高可用后端全链路掌控"
+    },
+    {
+      "num": "02",
+      "title": "Ship & Refine",
+      "desc": "拒绝空想，快速落地原型并打磨到极致"
+    },
+    {
+      "num": "03",
+      "title": "Embrace Every Bug",
+      "desc": "每个 Bug 都是通往更强架构的彩蛋"
+    }
+  ],
+  "techStack": [
+    {
+      "accent": "cyan",
+      "title": "Frontend · 前端交互",
+      "items": "TypeScript · React · Next.js · Vue"
+    },
+    {
+      "accent": "emerald",
+      "title": "Backend · 服务端架构",
+      "items": "Node.js · Python · Go · REST / RPC"
+    },
+    {
+      "accent": "amber",
+      "title": "Data & Infra · 数据与云原生",
+      "items": "PostgreSQL · Redis · Docker · Linux"
+    },
+    {
+      "accent": "violet",
+      "title": "AI & Tooling · 工程效率",
+      "items": "LLM Apps · Git · CI/CD · Automation"
+    }
+  ],
+  "milestones": [
+    {
+      "accent": "emerald",
+      "title": "Full-Stack Craft · 全栈架构",
+      "desc": "打磨高性能 Web 应用与端到端工程体验"
+    },
+    {
+      "accent": "cyan",
+      "title": "AI & Tooling · 效率工具",
+      "desc": "构建实用开发者工具与 AI 自动化工作流"
+    },
+    {
+      "accent": "amber",
+      "title": "Coffee & Bugs · 咖啡续航",
+      "desc": "用咖啡驱动灵感，用优雅代码抚平每个 Bug"
+    }
+  ]
+}

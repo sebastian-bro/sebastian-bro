@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="226" viewBox="0 0 408 226" fill="none">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131a24"/>
+      <stop offset="100%" stop-color="#0e131b"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.13)" stop-opacity="0"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.13)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.13)" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-3%" y="-5%" width="106%" height="114%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0"/>
+    </filter>
+  </defs>
+
+  <g>
+    <rect x="4" y="4" width="400" height="218" rx="20" fill="url(#cardGrad)" stroke="#243042" stroke-width="1"/>
+  </g>
+  <rect x="36" y="4.5" width="336" height="1" fill="url(#sheenGrad)"/>
+
+  <text x="24" y="35" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#38bdf8">TECH STACK</text>
+  <text x="112" y="35" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" font-size="11.8" fill="#64748b">· 全栈技能版图</text>
+  <g transform="translate(302, 20)">
+    <rect width="82" height="21" rx="10.5" fill="#17202e" stroke="#273549" stroke-width="1"/>
+    <text x="41" y="14" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#94a3b8">END-TO-END</text>
+  </g>
+  
+  <g transform="translate(24, 58)">
+    <rect width="360" height="31" rx="9" fill="#161f2c" stroke="#253347" stroke-width="1"/>
+    <rect x="5" y="4.5" width="84" height="22" rx="6.5" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.28)" stroke-width="0.9"/>
+    <circle cx="15" cy="15.5" r="2.6" fill="#38bdf8"/>
+    <text x="23" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#38bdf8">Frontend</text>
+    <text x="100" y="19.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#94a3b8">TypeScript · React · Next.js · Vue</text>
+  </g>
+  <g transform="translate(24, 96)">
+    <rect width="360" height="31" rx="9" fill="#161f2c" stroke="#253347" stroke-width="1"/>
+    <rect x="5" y="4.5" width="84" height="22" rx="6.5" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.30)" stroke-width="0.9"/>
+    <circle cx="15" cy="15.5" r="2.6" fill="#34d399"/>
+    <text x="23" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#34d399">Backend</text>
+    <text x="100" y="19.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#94a3b8">Node.js · Python · Go · REST / RPC</text>
+  </g>
+  <g transform="translate(24, 134)">
+    <rect width="360" height="31" rx="9" fill="#161f2c" stroke="#253347" stroke-width="1"/>
+    <rect x="5" y="4.5" width="84" height="22" rx="6.5" fill="rgba(251,191,36,0.14)" stroke="rgba(251,191,36,0.30)" stroke-width="0.9"/>
+    <circle cx="15" cy="15.5" r="2.6" fill="#fbbf24"/>
+    <text x="23" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#fbbf24">Data &amp; Ops</text>
+    <text x="100" y="19.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#94a3b8">PostgreSQL · Redis · Docker · Linux</text>
+  </g>
+  <g transform="translate(24, 172)">
+    <rect width="360" height="31" rx="9" fill="#161f2c" stroke="#253347" stroke-width="1"/>
+    <rect x="5" y="4.5" width="84" height="22" rx="6.5" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.30)" stroke-width="0.9"/>
+    <circle cx="15" cy="15.5" r="2.6" fill="#a78bfa"/>
+    <text x="23" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#a78bfa">AI &amp; Tools</text>
+    <text x="100" y="19.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#94a3b8">LLM Apps · Git · CI/CD · Automation</text>
+  </g>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="276" viewBox="0 0 408 276" fill="none">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="accentBarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.95)" stop-opacity="0"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.95)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.95)" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="amberOrb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanOrb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dotFade" cx="0.88" cy="0.18" r="0.68">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotMask">
+      <rect x="4" y="4" width="400" height="268" fill="url(#dotFade)"/>
+    </mask>
+    <pattern id="dotPattern" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.26"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="400" height="268" rx="20"/>
+    </clipPath>
+    <clipPath id="quoteClip">
+      <rect x="24" y="148" width="360" height="60" rx="12"/>
+    </clipPath>
+    <filter id="cardShadow" x="-3%" y="-5%" width="106%" height="114%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes pulseRing {
+      0% { transform: scale(0.85); opacity: 0.75; }
+      70% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.6s cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+    }
+  </style>
+
+  <g filter="url(#cardShadow)">
+    <rect x="4" y="4" width="400" height="268" rx="20" fill="url(#cardGrad)" stroke="#cbd5e1" stroke-width="1"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="4" y="4" width="400" height="268" fill="url(#dotPattern)" mask="url(#dotMask)"/>
+    <circle cx="370" cy="36" r="145" fill="url(#cyanOrb)"/>
+    <circle cx="52" cy="256" r="140" fill="url(#amberOrb)"/>
+    <rect x="36" y="4.5" width="336" height="1" fill="url(#sheenGrad)"/>
+  </g>
+
+  <!-- Status Pill & Tag -->
+  <g transform="translate(24, 24)">
+    <rect width="218" height="26" rx="13" fill="rgba(5,150,105,0.10)" stroke="rgba(5,150,105,0.24)" stroke-width="1"/>
+    <circle cx="15" cy="13" r="3.8" fill="#059669" class="pulse-ring"/>
+    <circle cx="15" cy="13" r="3.2" fill="#059669"/>
+    <text x="27" y="16.8" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6" fill="#059669">ONLINE · FULL-STACK DEV</text>
+  </g>
+  <text x="384" y="41" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#64748b">// CODE &amp; COFFEE</text>
+
+  <!-- Main Heading -->
+  <text x="24" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" font-size="30" font-weight="800" letter-spacing="-0.4" fill="#0f172a">
+    你好，我是 <tspan fill="url(#nameGrad)">小兄弟</tspan>
+  </text>
+  <text x="24" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="500" fill="#475569">
+    Hi, I'm Xiaoxiongdi · <tspan font-weight="700" fill="#0f172a">全栈天才程序员</tspan>
+  </text>
+
+  <!-- Slogan Callout Box -->
+  <g clip-path="url(#quoteClip)">
+    <rect x="24" y="148" width="360" height="60" rx="12" fill="#f1f5f9"/>
+    <rect x="24" y="148" width="4" height="60" fill="url(#accentBarGrad)"/>
+  </g>
+  <rect x="24" y="148" width="360" height="60" rx="12" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="40" y="173" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" font-size="14.5" font-weight="600" fill="#0f172a">“用咖啡驱动大脑，用 Bug 丰富生活”</text>
+  <text x="40" y="195" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#64748b">Powered by Coffee, Enriched by Bugs.</text>
+
+  <!-- Bottom capability chips -->
+  
+  <g transform="translate(24, 224)">
+    <rect width="84" height="27" rx="8.5" fill="#f8fafc" stroke="#dbe4f0" stroke-width="1"/>
+    <circle cx="12" cy="13.5" r="3" fill="#0284c7"/>
+    <text x="21" y="17.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#475569">Frontend</text>
+  </g>
+  <g transform="translate(116, 224)">
+    <rect width="78" height="27" rx="8.5" fill="#f8fafc" stroke="#dbe4f0" stroke-width="1"/>
+    <circle cx="12" cy="13.5" r="3" fill="#059669"/>
+    <text x="21" y="17.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#475569">Backend</text>
+  </g>
+  <g transform="translate(202, 224)">
+    <rect width="74" height="27" rx="8.5" fill="#f8fafc" stroke="#dbe4f0" stroke-width="1"/>
+    <circle cx="12" cy="13.5" r="3" fill="#d97706"/>
+    <text x="21" y="17.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#475569">System</text>
+  </g>
+  <g transform="translate(284, 224)">
+    <rect width="86" height="27" rx="8.5" fill="#f8fafc" stroke="#dbe4f0" stroke-width="1"/>
+    <circle cx="12" cy="13.5" r="3" fill="#7c3aed"/>
+    <text x="21" y="17.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500" fill="#475569">AI &amp; Dev</text>
+  </g>
+</svg>

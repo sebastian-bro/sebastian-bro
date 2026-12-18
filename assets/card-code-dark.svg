@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="226" viewBox="0 0 408 226" fill="none">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131a24"/>
+      <stop offset="100%" stop-color="#0e131b"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.13)" stop-opacity="0"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.13)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.13)" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-3%" y="-5%" width="106%" height="114%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .blink-cursor { animation: cursorBlink 1.1s steps(1, end) infinite; }
+  </style>
+
+  <g>
+    <rect x="4" y="4" width="400" height="218" rx="20" fill="url(#cardGrad)" stroke="#243042" stroke-width="1"/>
+  </g>
+  <rect x="36" y="4.5" width="336" height="1" fill="url(#sheenGrad)"/>
+
+  <!-- Mini Editor Chrome -->
+  <circle cx="24" cy="25" r="4.5" fill="#fb7185" fill-opacity="0.82"/>
+  <circle cx="40" cy="25" r="4.5" fill="#fbbf24" fill-opacity="0.82"/>
+  <circle cx="56" cy="25" r="4.5" fill="#34d399" fill-opacity="0.82"/>
+  <text x="74" y="29" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#94a3b8">developer.ts</text>
+  <g transform="translate(348, 14)">
+    <rect width="38" height="21" rx="6" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.28)" stroke-width="1"/>
+    <text x="19" y="14.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#38bdf8">TS</text>
+  </g>
+  <line x1="4" y1="45" x2="404" y2="45" stroke="#1f2a3a" stroke-width="1"/>
+
+  <!-- Clean 2-space indented syntax-highlighted code -->
+  <g font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.6">
+    <text x="22" y="72" fill="#475569">01</text>
+    <text x="48" y="72">
+      <tspan fill="#c084fc">const</tspan><tspan fill="#f1f5f9"> </tspan><tspan fill="#38bdf8" font-weight="600">dev</tspan><tspan fill="#64748b"> = {</tspan>
+    </text>
+
+    <text x="22" y="97" fill="#475569">02</text>
+    <text x="64" y="97">
+      <tspan fill="#93c5fd">alias</tspan><tspan fill="#64748b">: </tspan><tspan fill="#fbbf24">"小兄弟"</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+
+    <text x="22" y="122" fill="#475569">03</text>
+    <text x="64" y="122">
+      <tspan fill="#93c5fd">role</tspan><tspan fill="#64748b">: </tspan><tspan fill="#fbbf24">"全栈天才程序员"</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+
+    <text x="22" y="147" fill="#475569">04</text>
+    <text x="64" y="147">
+      <tspan fill="#93c5fd">fuel</tspan><tspan fill="#64748b">: [</tspan><tspan fill="#fbbf24">"Coffee"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#fbbf24">"Curiosity"</tspan><tspan fill="#64748b">],</tspan>
+    </text>
+
+    <text x="22" y="172" fill="#475569">05</text>
+    <text x="64" y="172">
+      <tspan fill="#93c5fd">motto</tspan><tspan fill="#64748b">: </tspan><tspan fill="#fbbf24">"用咖啡驱动大脑，用 Bug 丰富生活"</tspan><tspan fill="#64748b">,</tspan>
+    </text>
+
+    <text x="22" y="197" fill="#475569">06</text>
+    <text x="48" y="197">
+      <tspan fill="#64748b">};</tspan>
+    </text>
+    <rect class="blink-cursor" x="67" y="185" width="7" height="14" rx="1.5" fill="#fbbf24"/>
+  </g>
+</svg>
